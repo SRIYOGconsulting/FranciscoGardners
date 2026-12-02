@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import ClapFunction from '../../components/ClappingFunction';
+import Link from 'next/link';
 
 const About = () => {
   return (
@@ -18,9 +19,9 @@ const About = () => {
             About Us
           </h1>
           <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed text-base md:text-lg pt-2">
-           We believe every home and workspace deserves a beautiful green space.
+            We believe every home and workspace deserves a beautiful green space.
             Francisco Gardeners provides professional gardening and landscaping services in San Francisco.
-             Our mission is to bring plants, people, and nature together by creating healthy, well-maintained gardens that add beauty, relaxation, and sustainability to everyday life
+            Our mission is to bring plants, people, and nature together by creating healthy, well-maintained gardens that add beauty, relaxation, and sustainability to everyday life
           </p>
         </div>
       </section>
@@ -30,13 +31,13 @@ const About = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl font-extrabold text-[#0f3822] leading-snug">
-              Professional Gardening  <br /> Services in San Francisco 
+              Professional Gardening  <br /> Services in San Francisco
             </h2>
-            
+
             <p className="text-gray-600 leading-relaxed text-base">
-              Every project we&apos;ve worked on has been a shared journey — from planting ideas to watching them bloom. 
-              Together with our customers, we&apos;ve grown not just gardens, but meaningful relationships rooted in care, 
-              trust, and a love for greenery. Whether it&apos;s a small balcony plant or a full backyard transformation, 
+              Every project we&apos;ve worked on has been a shared journey — from planting ideas to watching them bloom.
+              Together with our customers, we&apos;ve grown not just gardens, but meaningful relationships rooted in care,
+              trust, and a love for greenery. Whether it&apos;s a small balcony plant or a full backyard transformation,
               we&apos;re here to make every space greener, one plant at a time.
             </p>
 
@@ -117,7 +118,7 @@ const About = () => {
         </div>
       </section>
 
-   
+
       <div className="text-center pt-12 pb-6">
         <h2 className="text-3xl md:text-4xl font-black text-[#0f3822] tracking-tight">
           Our Mission
@@ -125,11 +126,11 @@ const About = () => {
       </div>
 
       {/*  this is the scrollable image or background image */}
-      <section 
+      <section
         className="relative h-64 md:h-80 w-full flex flex-col items-center justify-center text-center px-4 bg-fixed bg-cover bg-center"
         style={{ backgroundImage: "url('/about/img5.jpg')" }}
       >
-      
+
         <div className="absolute inset-0 bg-emerald-950/75" />
 
         <div className="relative z-10 max-w-3xl mx-auto space-y-2">
@@ -141,45 +142,48 @@ const About = () => {
           </h3>
         </div>
       </section>
-      
-<section className="max-w-7xl mx-auto px-4 md:px-8 py-12">
-  <div className="bg-[#f0fdfa] rounded-3xl p-8 md:p-12 border border-emerald-100/50 flex flex-col md:flex-row items-center justify-between gap-8">
-    {/* Left Text Content */}
-    <div className="space-y-4 max-w-lg text-left">
-      <h2 className="text-3xl md:text-4xl font-extrabold text-[#0f3822] tracking-tight">
-        Got Plants to Share?
-      </h2>
-      <p className="text-gray-600 text-sm md:text-base leading-relaxed">
-        Turn your homegrown plants into something more. Join Garden Sansar and sell your greens to plant lovers across Nepal!
-      </p>
-      <div className="pt-2">
-        <button className="bg-gradient-to-r from-emerald-500 to-teal-700 text-white font-semibold px-6 py-3 rounded-full shadow-md hover:opacity-90 transition-opacity">
-          Become a Partner
-        </button>
-      </div>
-    </div>
 
-    {/* Right Images */}
-    <div className="flex items-center gap-4 relative">
-      <div className="relative w-44 h-56 md:w-52 md:h-64 rounded-2xl overflow-hidden shadow-sm translate-y-4">
-        <Image
-          src="/about/homegrown.jpg"
-          alt="Homegrown plant"
-          fill
-          className="object-cover"
-        />
-      </div>
-      <div className="relative w-44 h-56 md:w-52 md:h-64 rounded-2xl overflow-hidden shadow-sm -translate-y-4">
-        <Image
-          src="/about/plant.jpg"
-          alt="Potted plant decor"
-          fill
-          className="object-cover"
-        />
-      </div>
-    </div>
-  </div>
-</section>
+      <section className="max-w-7xl mx-auto px-4 md:px-8 py-12">
+        <div className="bg-[#f0fdfa] rounded-3xl p-8 md:p-12 border border-emerald-100/50 flex flex-col md:flex-row items-center justify-between gap-8">
+          {/* Left Text Content */}
+          <div className="space-y-4 max-w-lg text-left">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-[#0f3822] tracking-tight">
+              Got Plants to Share?
+            </h2>
+            <p className="text-gray-600 text-sm md:text-base leading-relaxed">
+              Turn your homegrown plants into something more. Join Garden Sansar and sell your greens to plant lovers across Nepal!
+            </p>
+            <div className="pt-2">
+              <Link
+                href="/partner"
+                className="inline-block bg-gradient-to-r from-emerald-500 to-teal-700 text-white font-semibold px-6 py-3 rounded-full shadow-md hover:opacity-90 transition-opacity"
+              >
+                Become a Partner
+              </Link>
+            </div>
+          </div>
+
+          {/* Right Images */}
+          <div className="flex items-center gap-4 relative">
+            <div className="relative w-44 h-56 md:w-52 md:h-64 rounded-2xl overflow-hidden shadow-sm translate-y-4">
+              <Image
+                src="/about/homegrown.jpg"
+                alt="Homegrown plant"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="relative w-44 h-56 md:w-52 md:h-64 rounded-2xl overflow-hidden shadow-sm -translate-y-4">
+              <Image
+                src="/about/plant.jpg"
+                alt="Potted plant decor"
+                fill
+                className="object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
 
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-8 flex justify-start">
         <ClapFunction />
