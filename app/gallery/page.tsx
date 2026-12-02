@@ -29,7 +29,7 @@ interface GalleryItem {
   caption: string;
 }
 
-const gardenProjects: GalleryItem[] = Array.from({ length: 30 }, (_, i) => ({
+const gardenProjects: GalleryItem[] = Array.from({ length: 33 }, (_, i) => ({
   id: i + 1,
   imageUrl: `/gallery/${i + 1}.jpg`,
   altText: `Francisco Gardens landscaping project ${i + 1}`,
@@ -38,6 +38,7 @@ const gardenProjects: GalleryItem[] = Array.from({ length: 30 }, (_, i) => ({
 
 export default function GalleryPage() {
   const [selectedImage, setSelectedImage] = useState<GalleryItem | null>(null);
+  console.log("Total gallery images:", gardenProjects.length);
 
   return (
     <div className="mb-40">
@@ -56,6 +57,7 @@ export default function GalleryPage() {
           {gardenProjects.map((item) => (
             <div
               key={item.id}
+              data-gallery-image={item.imageUrl}
               className="relative w-full h-72 rounded-xl overflow-hidden shadow-md cursor-pointer group border border-green-100"
               onClick={() => setSelectedImage(item)}
             >
@@ -63,6 +65,7 @@ export default function GalleryPage() {
                 src={item.imageUrl}
                 alt={item.altText}
                 fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover group-hover:scale-105 transition duration-300"
               />
               <div className="absolute bottom-0 left-0 w-full px-4 py-3 bg-gradient-to-t from-[#0D402B]/90 to-transparent text-white text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">

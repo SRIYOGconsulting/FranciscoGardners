@@ -131,15 +131,16 @@ export default function Home() {
             <div className="mt-6 sm:mt-8 flex flex-wrap gap-4">
               <Link
                 href="/about"
-                className="inline-block border-2 border-[#0D5D59] py-2 px-6 rounded-md text-[#0D5D59] sm:text-gray-100 font-semibold hover:bg-[#0D5D59] hover:text-white transition duration-300 cursor-pointer"
+                
+                
+                className="inline-block border-2 border-white py-2 px-6 rounded-md text-[#0D5D59] sm:text-gray-100 font-semibold hover:bg-[#0D5D59] hover:text-white sm:hover:border-[#0D5D59] transition duration-300 cursor-pointer"
               >
                 About
               </Link>
 
               <Link
                 href="/book"
-                className="inline-block bg-[#0D5D59] sm:bg-transparent border-2 border-[#0D5D59] py-2 px-6 rounded-md text-white sm:text-gray-100 font-semibold hover:bg-[#094744] sm:hover:bg-[#0D5D59] hover:text-white transition duration-300 cursor-pointer"
-              >
+                className="inline-flex items-center justify-center border-2 border-[#0D5D59] sm:border-[#0D5D59]  py-2 bg-[#0D5D59] px-6 rounded-md text-[#0D5D59] sm:text-white font-semibold hover:bg-[#0D5D59] sm:hover:bg-white hover:text-white sm:hover:text-[#0D5D59] transition duration-300">
                 Book a Service
               </Link>
             </div>

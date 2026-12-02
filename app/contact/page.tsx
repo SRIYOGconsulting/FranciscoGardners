@@ -15,6 +15,13 @@ export default function Contact() {
         message: ''
     });
 
+    const validatePhone = (phone: string) => {
+        const digits = phone.replace(/\D/g, "");
+        const validCharacters = /^[0-9+().\s-]+$/.test(phone);
+
+        return validCharacters && digits.length >= 7 && digits.length <= 15;
+    };
+
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
         setFormData({
             ...formData,
@@ -23,6 +30,10 @@ export default function Contact() {
     };
 
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+        if (!validatePhone(formData.phone)) {
+            alert("Please enter a valid phone number (7–15 digits).");
+            return;
+        }
         e.preventDefault();
         console.log('Form submitted:', formData);
         alert('Thank you for reaching out to Francisco Gardeners! Our team will get back to you shortly.');
@@ -63,6 +74,8 @@ export default function Contact() {
         'Australia (+61)', 'France (+33)', 'Germany (+49)', 'India (+91)',
         'Japan (+81)', 'Nepal (+977)', 'Spain (+34)'
     ];
+
+
 
     return (
         <div className="">
@@ -201,11 +214,12 @@ export default function Contact() {
                                     <input
                                         type="tel"
                                         name="phone"
-                                        placeholder="(415) 555-0148"
                                         value={formData.phone}
                                         onChange={handleChange}
+                                        placeholder="+977 98XXXXXXXX"
+                                        pattern="[0-9+().\s-]+"
+                                        title="Enter a phone number containing 7–15 digits."
                                         required
-                                        className="w-full px-4 py-2.5 border border-gray-300 rounded text-sm focus:ring-2 focus:ring-emerald-600 focus:border-transparent focus:bg-white focus:outline-none"
                                     />
                                 </div>
                                 <div>
