@@ -67,18 +67,18 @@ const SEARCH_ITEMS: SearchItem[] = [
     keywords: ["contact", "quote", "email", "phone", "address", "location", "support"],
   },
   {
-    title: "Career",
-    href: "/career",
+    title: "Partnership",
+    href: "/partner",
     category: "Company",
-    description: "Open roles and opportunities to join our gardening crew.",
-    keywords: ["career", "careers", "jobs", "hiring", "work", "apply", "positions"],
+    description: "Partner with Francisco Gardeners and grow with our team.",
+    keywords: ["partner", "partnership", "collaboration", "business", "affiliate"],
   },
   {
-    title: "Notice",
-    href: "/notice",
-    category: "Page",
-    description: "Announcements, seasonal updates, and important notices.",
-    keywords: ["notice", "notices", "news", "announcements", "updates", "alerts"],
+    title: "Book a service",
+    href: "/services",
+    category: "Service",
+    description: "Browse and book professional gardening and landscaping services.",
+    keywords: ["book", "booking", "service", "appointment", "gardening", "landscaping"],
   },
 ];
 
@@ -208,7 +208,6 @@ const Header = () => {
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
     { name: "Services", href: "/services" },
-    { name: "Feedback", href: "/feedback" },
     { name: "Team", href: "/team" },
     { name: "Contact", href: "/contact" },
   ];
@@ -250,15 +249,15 @@ const Header = () => {
                   );
                 })}
 
-                <Link href="/career">
+                <Link href="/partner">
                   <button className="border cursor-pointer text-[14px] font-medium border-teal-900 dark:border-emerald-400 text-teal-900 dark:text-emerald-300 hover:text-white rounded px-3.5 py-1 hover:bg-teal-900 dark:hover:bg-emerald-600 transition-all duration-200">
-                    Career
+                    Partnership
                   </button>
                 </Link>
 
-                <Link href="/notice">
+                <Link href="/services">
                   <button className="bg-teal-900 dark:bg-emerald-700 cursor-pointer text-[14px] font-medium border border-teal-900 dark:border-emerald-700 text-white px-3.5 py-1 rounded hover:bg-teal-800 dark:hover:bg-emerald-600 transition-all duration-200">
-                    Notice
+                    Book a service
                   </button>
                 </Link>
               </nav>
@@ -353,8 +352,8 @@ const Header = () => {
                         Not found on this website
                       </p>
                       <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-                        Try searching for Services, Team, Career, Notice, or
-                        Contact.
+                        Try searching for Services, Team, Partnership, Book a service,
+                        or Contact.
                       </p>
                     </div>
                   )}
@@ -397,7 +396,7 @@ const Header = () => {
             <button
               onClick={triggerTheme}
               aria-label="Toggle theme"
-              className={`flex items-center justify-center text-sm cursor-pointer rounded-full h-8 w-8 shrink-0 transition-transform hover:scale-105 ${
+              className={`flex items-center justify-center text-sm cursor-pointer rounded-full h-7 w-7 shrink-0 transition-transform hover:scale-105 ${
                 darkIcon
                   ? "bg-black text-white rotate-45"
                   : "bg-white text-black border border-gray-200 shadow-sm"
@@ -446,19 +445,19 @@ const Header = () => {
 
                   <div className="border-t border-gray-200 dark:border-neutral-700 my-2.5 pt-2.5 grid grid-cols-2 gap-2">
                     <Link
-                      href="/career"
+                      href="/partner"
                       onClick={() => setShowMenuPopup(false)}
                       className="text-center border border-teal-900 dark:border-emerald-400 text-teal-900 dark:text-emerald-300 hover:bg-teal-900 dark:hover:bg-emerald-600 hover:text-white text-xs font-medium py-1.5 rounded-md transition-colors"
                     >
-                      Career
+                      Partnership
                     </Link>
 
                     <Link
-                      href="/notice"
+                      href="/services"
                       onClick={() => setShowMenuPopup(false)}
                       className="text-center bg-teal-900 dark:bg-emerald-700 text-white hover:bg-teal-800 dark:hover:bg-emerald-600 text-xs font-medium py-1.5 rounded-md transition-colors"
                     >
-                      Notice
+                      Book a service
                     </Link>
                   </div>
                 </div>
@@ -548,8 +547,8 @@ const Header = () => {
                   <div className="rounded-lg bg-gray-50 dark:bg-neutral-800 p-3 text-xs text-gray-600 dark:text-gray-300">
                     This term does not match any section in the current site
                     index. Try searching <span className="font-medium">Services</span>,{" "}
-                    <span className="font-medium">Career</span>, or{" "}
-                    <span className="font-medium">Notice</span>.
+                    <span className="font-medium">Partnership</span>, or{" "}
+                    <span className="font-medium">Book a service</span>.
                   </div>
                 )}
               </div>

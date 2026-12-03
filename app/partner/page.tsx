@@ -40,9 +40,7 @@ export default function PartnerPage() {
       {/* Hero */}
       <section className="bg-[#f0fdfa] py-14 px-4 text-center">
         <div className="max-w-3xl mx-auto">
-          <p className="text-emerald-700 font-semibold text-sm mb-3">
-            PARTNERSHIP OPPORTUNITIES
-          </p>
+  
           <h1 className="text-4xl md:text-5xl font-extrabold text-[#0f3822] mb-4">
             Become a Partner
           </h1>
@@ -126,7 +124,7 @@ export default function PartnerPage() {
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
-                  placeholder="+1 415 555 0123"
+                  placeholder="+1 415 555 xxxx"
                   pattern="[0-9+(). -]{7,20}"
                   title="Enter a valid phone number using 7–20 digits or phone characters."
                   required

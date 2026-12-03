@@ -22,7 +22,7 @@ export default function History() {
                             width={800}
                             src="/history/3.jpg"
                             alt="Francisco Gardeners Beginning"
-                            className="w-full h-80 md:h-[400px] object-cover"
+                            className="w-full h-[420px] md:h-[520px] object-cover"
                         />
                     </div>
                 </section>
@@ -89,30 +89,30 @@ export default function History() {
                     <div className="space-y-6">
 
                         <div className="p-6 card rounded-2xl shadow-sm border border-emerald-100 bg-white hover:shadow-md transition-all">
-                            <h3 className="text-xl font-bold text-[#0D402B]">2018 – Francisco Gardeners Established</h3>
+                            <h3 className="text-xl font-bold text-[#0D402B]">2007 – A Local Gardening Service Begins</h3>
                             <p className="mt-2 text-gray-700">
-                                Official founding of Francisco Gardeners in San Francisco, focusing on organic lawn care and residential yard maintenance.
+                                Francisco Gardeners begins serving San Francisco homes with hands-on lawn care and garden maintenance.
                             </p>
                         </div>
 
                         <div className="p-6 card rounded-2xl shadow-sm border border-emerald-100 bg-white hover:shadow-md transition-all">
-                            <h3 className="text-xl font-bold text-[#0D402B]">2020 – Commercial & Estate Landscaping</h3>
+                            <h3 className="text-xl font-bold text-[#0D402B]">2012 – Growing Across the Neighborhoods</h3>
                             <p className="mt-2 text-gray-700">
-                                Expanded services to larger commercial spaces, urban rooftop gardens, and comprehensive irrigation management systems.
+                                The team expands its work to more San Francisco neighborhoods, caring for a wider range of residential gardens and outdoor spaces.
                             </p>
                         </div>
 
                         <div className="p-6 card rounded-2xl shadow-sm border border-emerald-100 bg-white hover:shadow-md transition-all">
-                            <h3 className="text-xl font-bold text-[#0D402B]">2022 – Zero-Emission Green Initiative</h3>
+                            <h3 className="text-xl font-bold text-[#0D402B]">2018 – Expanding Landscaping Services</h3>
                             <p className="mt-2 text-gray-700">
-                                Transitioned primary maintenance equipment to battery-powered, low-noise tools and introduced 100% organic, pet-safe treatments.
+                                The service offering grows to include broader landscape care, planting, pruning, and outdoor improvements.
                             </p>
                         </div>
 
                         <div className="p-6 card rounded-2xl shadow-sm border border-emerald-100 bg-white hover:shadow-md transition-all">
-                            <h3 className="text-xl font-bold text-[#0D402B]">2024 – Smart Irrigation & Design Studio</h3>
+                            <h3 className="text-xl font-bold text-[#0D402B]">2024 – Sustainable Design & Smart Irrigation</h3>
                             <p className="mt-2 text-gray-700">
-                                Launched full 3D landscape design consultations and smart water management systems catered to Bay Area microclimates.
+                                Francisco Gardeners brings together landscape design and water-conscious irrigation solutions suited to the Bay Area and its varied microclimates.
                             </p>
                         </div>
 

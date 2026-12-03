@@ -33,13 +33,13 @@ const Payment = () => {
               <span>Account Name:</span> <span className="font-semibold">Francisco Gardeners</span>
             </p>
             <p className="text-xl">
-              Account number: 00701017502051
+              Account number: xxxxxxxxxxxxxx
             </p>
             <p className="text-xl">
               Branch: Market Street Branch, San Francisco, CA
             </p>
             <p className="text-xl">
-              SWIFT CODE: NARBNPKA
+              SWIFT CODE: xxxxxxxx
             </p>
             <p className="text-xl">
               URL:{" "}
@@ -53,7 +53,7 @@ const Payment = () => {
               </a>
             </p>
             <p className="pt-8 text-2xl ">
-              VAT Number: 606683203
+              VAT Number: xxxxxxxxxxx
             </p>
           </div>
 

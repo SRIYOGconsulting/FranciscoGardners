@@ -30,7 +30,7 @@ const Footer = () => {
             </div>
 
             <p className="text-[15px] leading-relaxed  mb-4">
-              Established on June 14, 2018, Francisco Gardeners, based in San Francisco, California, is a leading provider of sustainable landscaping and gardening solutions dedicated to enhancing outdoor spaces across residential, commercial, and urban sectors.
+              Francisco Gardeners, based in San Francisco, California, is a leading provider of sustainable landscaping and gardening solutions dedicated to enhancing outdoor spaces across residential, commercial, and urban sectors.
             </p>
 
             <p className="text-[15px] leading-relaxed ">

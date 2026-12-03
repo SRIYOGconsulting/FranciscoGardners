@@ -38,24 +38,6 @@ const featuredServices = [
     description:
       "Restore order and beauty to overgrown, messy yards with complete property clearing, leaf removal, and eco-friendly green waste disposal.",
   },
-  {
-    title: "Hardscaping",
-    img: "/services/10.jpg",
-    description:
-      "Design and build durable, aesthetically stunning outdoor structures, stone pathways, and retaining walls tailored to San Francisco’s hilly terrain and coastal climate.",
-  },
-  {
-    title: "Hedge & Shrub Trimming",
-    img: "/services/20.jpg",
-    description:
-      "Maintain privacy, clean lines, and plant health with expert precision hand-pruning and electric hedge trimming.",
-  },
-  {
-    title: "Sustainable Landscaping",
-    img: "/services/30.jpg",
-    description:
-      "Create breathtaking, environmentally self-sustaining gardens using California native plants, permeable surfaces, and bio-retention systems.",
-  },
 ];
 
 const createSlug = (title: string) =>
@@ -152,7 +134,7 @@ export default function Home() {
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-[1200px] mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-left">
           <div>
-            <p className="text-2xl sm:text-3xl font-bold text-[#0D402B]">7+ Years</p>
+            <p className="text-2xl sm:text-3xl font-bold text-[#0D402B]">{new Date().getFullYear() - 2007}+ Years</p>
             <p className="text-sm text-gray-600 mt-1">Maintaining SF yards &amp; courtyards</p>
           </div>
           <div>
@@ -160,8 +142,8 @@ export default function Home() {
             <p className="text-sm text-gray-600 mt-1">Residential, HOA &amp; storefront properties</p>
           </div>
           <div>
-            <p className="text-2xl sm:text-3xl font-bold text-[#0D402B]"> Organic</p>
-            <p className="text-sm text-gray-600 mt-1">Pet-safe soil care &amp; green-waste composting</p>
+            <p className="text-2xl sm:text-3xl font-bold text-[#0D402B]">100+ Members</p>
+            <p className="text-sm text-gray-600 mt-1">A growing community of gardening and landscaping professionals</p>
           </div>
           <div>
             <p className="text-2xl sm:text-3xl font-bold text-[#0D402B]">48-Hr Quotes</p>
@@ -175,19 +157,11 @@ export default function Home() {
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-[#0D5D59]">
+              <p className="text-sm font-semibold tracking-wider text-[#0D5D59]">
                 Our Services
               </p>
-              <h2 className="text-2xl sm:text-4xl font-bold text-[#0D402B] mt-2">
-                Gardening &amp; Landscaping in San Francisco
-              </h2>
             </div>
-            <Link
-              href="/services"
-              className="text-[#0D5D59] font-semibold hover:underline text-sm sm:text-base"
-            >
-              View all 46 services &rarr;
-            </Link>
+
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -242,19 +216,11 @@ export default function Home() {
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-[#0D5D59]">
+              <p className="text-sm font-semibold tracking-wider text-[#0D5D59]">
                 Recent Work
               </p>
-              <h2 className="text-2xl sm:text-4xl font-bold text-[#0D402B] mt-2">
-                Around the Neighborhoods
-              </h2>
+
             </div>
-            <Link
-              href="/gallery"
-              className="text-[#0D5D59] font-semibold hover:underline text-sm sm:text-base"
-            >
-              Browse all 30 projects &rarr;
-            </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -298,9 +264,7 @@ export default function Home() {
               <p className="text-sm font-semibold uppercase tracking-wider text-[#0D5D59]">
                 How We Work
               </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#0D402B] mt-2">
-                Straightforward Scheduling, No Surprises
-              </h2>
+
             </div>
 
             <div className="space-y-6">
@@ -365,7 +329,7 @@ export default function Home() {
 
             <div className="pt-6 border-t border-gray-200">
               <blockquote className="text-sm text-gray-700 italic leading-relaxed">
-                &ldquo;Francisco&rsquo;s crew cleared five years of overgrown ivy in one afternoon and set up a simple drip line for our hydrangeas. They show up every second Tuesday like clockwork.&rdquo;
+                Francisco Gardeners cleared five years of overgrown ivy in one afternoon and set up a simple drip line for our hydrangeas. They show up every second Tuesday like clockwork.&rdquo;
               </blockquote>
               <p className="text-xs font-semibold text-gray-900 mt-3">
                 — Claire M., Homeowner in Bernal Heights

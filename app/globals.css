@@ -68,6 +68,73 @@ body {
   background: var(--black);
 }
 
+.dark :is(
+  .bg-white,
+  .bg-gray-50,
+  .bg-gray-100,
+  .bg-gray-200,
+  .bg-gray-300,
+  .bg-slate-50,
+  [class~="bg-white/90"],
+  .bg-emerald-50,
+  .bg-emerald-100,
+  .bg-green-100,
+  .bg-teal-50,
+  .bg-teal-100,
+  [class~="bg-emerald-50/30"],
+  [class~="bg-emerald-50/40"],
+  [class~="bg-emerald-50/50"],
+  [class~="bg-emerald-50/60"],
+  [class~="bg-emerald-100/60"],
+  [class~="bg-emerald-100/70"],
+  [class~="bg-teal-50/70"],
+  [class~="bg-slate-50/50"],
+  [class~="bg-[#F4FAF6]"],
+  [class~="bg-[#F7FAF8]"],
+  [class~="bg-[#f0fdfa]"]
+):not([class~="sm:bg-transparent"]) {
+  background-color: #27272a;
+}
+
+.dark :is(
+  .text-black,
+  .text-gray-900,
+  .text-gray-800,
+  .text-gray-700,
+  .text-gray-600,
+  .text-slate-900,
+  .text-emerald-900,
+  .text-teal-900,
+  [class~="text-[#0D402B]"],
+  [class~="text-[#0f3822]"],
+  [class~="text-[#0D5D59]"],
+  [class~="text-[#074842]"],
+  [class~="text-[#0d5c3a]"],
+  [class~="text-[#888888]"]
+) {
+  color: #e5e7eb;
+}
+
+.dark .text-gray-500 {
+  color: #a1a1aa;
+}
+
+.dark :is(
+  .border-gray-50,
+  .border-gray-100,
+  .border-gray-200,
+  .border-gray-300,
+  .border-emerald-100,
+  .border-emerald-200,
+  .border-emerald-400
+) {
+  border-color: #52525b;
+}
+
+.dark :is(input, select, textarea) {
+  color-scheme: dark;
+}
+
 @keyframes scroll {
   from {
     transform: translateX(0);
@@ -83,4 +150,37 @@ body {
 
 .animate-scroll:hover {
   animation-play-state: paused;
+}
+
+.phone-ripple {
+  position: relative;
+  isolation: isolate;
+}
+
+.phone-ripple::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  border: 2px solid #60a5fa;
+  border-radius: 9999px;
+  content: "";
+  pointer-events: none;
+  animation: phone-ripple 1.8s ease-out infinite;
+}
+
+@keyframes phone-ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phone-ripple::before {
+    animation: none;
+  }
 }

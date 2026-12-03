@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import CookieConsent from "@/components/CookieConsent";
 import Footer from "@/components/Footer";
+import Floating from "@/components/Floating";
 import Header from "@/components/Header";
 import Navbar from "@/components/Navbar";
 import RoadBlock from "@/components/Roadblock";
@@ -18,7 +19,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Francisco Gardeners",
+  title: "Francisco Gardeners | Professional Gardening & Landscaping in San Francisco, California",
   description: "Next Js Boilerplate",
 };
 
@@ -37,6 +38,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <Floating />
         <CookieConsent />
         <RoadBlock />
       </body>

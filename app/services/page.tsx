@@ -72,13 +72,12 @@ export default function Certificate() {
         { title: 'Irrigation System Repair & Maintenance', img: '/services/42.jpg', description: 'Keep your automated watering system operating at peak efficiency with expert valve repairs, leak fixing, and controller programming.' },
         { title: 'Outdoor Living Space Installation', img: '/services/44.jpg', description: 'Expand your homes indoor footprint into custom outdoor kitchens, built-in fire pits, dining pergolas, and stone lounge seating.' },
         { title: 'Tree Lighting', img: '/services/45.jpg', description: 'Highlight tree canopies, trunks, and branches with weather-resistant warm LED lighting for evening curb appeal, ambiance, and seasonal displays.' },
-        { title: 'Plant Rental Service', img: '/services/46.jpg', description: 'Rent lush potted plants, specimen trees, and greenery for offices, events, photoshoots, and staging with flexible delivery and care options.' },
     ];
 
     return (
         <div className='relative'>
             <div className="px-6 sm:px-10 py-14 max-w-7xl mx-auto">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 md:gap-16 lg:gap-20">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
                     {certificates.map((cert, idx) => {
                         const slug = createSlug(cert.title);
                         return (
@@ -100,7 +99,10 @@ export default function Certificate() {
 
                                 {/* Content Section */}
                                 <div className="p-5 sm:p-6 text-left flex flex-col">
-                                    <h2 className="text-xl font-bold text-gray-900">
+                                    <h2
+                                        className="overflow-hidden text-ellipsis whitespace-nowrap text-lg font-bold text-gray-900"
+                                        title={cert.title}
+                                    >
                                         {cert.title}
                                     </h2>
                                     <p className="mt-1.5 text-sm text-gray-600 line-clamp-3 leading-relaxed">
@@ -108,16 +110,16 @@ export default function Certificate() {
                                     </p>
 
                                     {/* Action Buttons */}
-                                    <div className="mt-3.5 flex flex-wrap items-center gap-3">
+                                    <div className="mt-3.5 flex flex-nowrap items-center gap-2">
                                         <Link
                                             href={`/services/${slug}`}
-                                            className="inline-block px-4 py-2 bg-teal-900 hover:bg-teal-800 text-white rounded-md text-sm font-medium transition-colors"
+                                            className="inline-block whitespace-nowrap px-2 py-2 bg-teal-900 hover:bg-teal-800 text-white rounded-md text-xs sm:px-4 sm:text-sm font-medium transition-colors"
                                         >
                                             Browse More
                                         </Link>
                                         <Link
                                             href={`/contact?service=${encodeURIComponent(cert.title)}`}
-                                            className="inline-block px-4 py-2 border border-gray-300 hover:border-teal-900 text-gray-800 hover:text-teal-900 rounded-md text-sm font-medium transition-colors"
+                                            className="inline-block whitespace-nowrap px-2 py-2 border border-gray-300 hover:border-teal-900 text-gray-800 hover:text-teal-900 rounded-md text-xs sm:px-4 sm:text-sm font-medium transition-colors"
                                         >
                                             Book this Service
                                         </Link>

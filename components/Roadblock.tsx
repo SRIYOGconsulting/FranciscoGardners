@@ -22,19 +22,12 @@ const AVAILABLE: Record<string, number[]> = {
 
 function getRoadblockImage(month: string, day: number): string {
   const days = AVAILABLE[month];
-  if (!days?.length) return DEFAULT_IMAGE;
 
-  if (days.includes(day)) {
+  if (days?.includes(day)) {
     return `/roadblock/${month}/${day}.jpg`;
   }
 
-  // Prefer the nearest earlier day, otherwise the closest later day
-  const earlier = days.filter((d) => d <= day);
-  if (earlier.length) {
-    return `/roadblock/${month}/${Math.max(...earlier)}.jpg`;
-  }
-
-  return `/roadblock/${month}/${Math.min(...days)}.jpg`;
+  return DEFAULT_IMAGE;
 }
 
 const RoadBlock = () => {

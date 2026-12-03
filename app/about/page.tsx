@@ -19,7 +19,6 @@ const About = () => {
             About Us
           </h1>
           <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed text-base md:text-lg pt-2">
-            We believe every home and workspace deserves a beautiful green space.
             Francisco Gardeners provides professional gardening and landscaping services in San Francisco.
             Our mission is to bring plants, people, and nature together by creating healthy, well-maintained gardens that add beauty, relaxation, and sustainability to everyday life
           </p>
@@ -73,7 +72,7 @@ const About = () => {
       <section className="bg-slate-50/50 py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-extrabold text-center text-[#0f3822] mb-12">
-            Making Garden of Dreams
+            Making Your Dream Garden
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -138,7 +137,7 @@ const About = () => {
             To reconnect people with nature
           </p>
           <h3 className="text-2xl md:text-4xl font-extrabold text-[#d1fae5] leading-snug">
-            one plant, one garden, one moment <br className="hidden md:inline" /> at a time.
+            Nurturing greener spaces for a healthier San Francisco.
           </h3>
         </div>
       </section>

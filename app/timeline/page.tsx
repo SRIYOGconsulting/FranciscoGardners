@@ -5,29 +5,54 @@ export default function Timeline() {
 
     const events = [
         {
+            year: "2007",
+            title: "A Local Gardening Service Begins",
+            description: "Francisco Gardeners begins serving San Francisco homes with hands-on lawn care and garden maintenance.",
+        },
+        {
+            year: "2010",
+            title: "Building Neighborhood Roots",
+            description: "Word-of-mouth referrals help the team care for more residential gardens across San Francisco.",
+        },
+        {
+            year: "2012",
+            title: "Growing Across the Neighborhoods",
+            description: "The team expands its work to more San Francisco neighborhoods and a wider range of outdoor spaces.",
+        },
+        {
+            year: "2015",
+            title: "More Ways to Care for Gardens",
+            description: "Services grow to include broader planting, pruning, and ongoing landscape maintenance.",
+        },
+        {
             year: "2018",
-            title: "Company Founded",
-            description: "Francisco Gardeners was established in San Francisco to provide reliable residential lawn care and organic yard maintenance.",
+            title: "Expanding Landscaping Services",
+            description: "The service offering grows to include landscape improvements and tailored care for residential properties.",
         },
         {
             year: "2020",
-            title: "Service Expansion",
-            description: "Introduced specialized tree care, gutter cleaning, and comprehensive irrigation management services.",
+            title: "Adapting to Changing Garden Needs",
+            description: "The team continues supporting clients with practical garden care and outdoor maintenance through changing seasons.",
         },
         {
             year: "2021",
-            title: "Commercial Landscaping",
-            description: "Expanded operations to commercial complexes and urban rooftop gardens across the Bay Area.",
+            title: "A Focus on Water-Wise Gardens",
+            description: "Water-conscious planting and irrigation become an important part of helping Bay Area gardens thrive.",
         },
         {
-            year: "2023",
-            title: "Team & Equipment Growth",
-            description: "Scaled up with certified arborists, landscape architects, and transitioned to sustainable battery-powered tools.",
+            year: "2022",
+            title: "Growing Sustainable Practices",
+            description: "Sustainable approaches to plant selection, soil care, and garden maintenance guide more projects.",
         },
         {
             year: "2024",
-            title: "Smart Eco-Gardening",
-            description: "Integrated smart drip-irrigation technology, drought-tolerant flora designs, and advanced customer care portals.",
+            title: "Sustainable Design & Smart Irrigation",
+            description: "Landscape design and water-conscious irrigation solutions come together for the Bay Area's varied microclimates.",
+        },
+        {
+            year: "2026",
+            title: "Continuing the Journey",
+            description: "Francisco Gardeners continues helping San Francisco homes and businesses create greener, well-cared-for outdoor spaces.",
         },
     ];
 

@@ -44,19 +44,19 @@ export default function Contact() {
     const teamMembers = [
         {
             name: 'James Walker',
-            designation: 'Deep Cleaning Specialist',
+            designation: 'Business Manager',
             img: '/team/1 (1).png',
             email: 'james@franciscogardeners.com'
         },
         {
             name: 'Jacob Collins',
-            designation: 'Lawn Care Specialist',
+            designation: 'Field Supervisor',
             img: '/team/5(1).png',
             email: 'jacob@franciscogardeners.com'
         },
         {
             name: 'Benjamin Stewart',
-            designation: 'Tree Cutting Technician',
+            designation: 'Site Supervisor',
             img: '/team/6(1).png',
             email: 'benjamin@franciscogardeners.com'
         },
@@ -72,7 +72,7 @@ export default function Contact() {
     const countries = [
         'United States (+1)', 'Canada (+1)', 'Mexico (+52)', 'United Kingdom (+44)',
         'Australia (+61)', 'France (+33)', 'Germany (+49)', 'India (+91)',
-        'Japan (+81)', 'Nepal (+977)', 'Spain (+34)'
+        'Japan (+81)', 'Others'
     ];
 
 
@@ -185,7 +185,7 @@ export default function Contact() {
                                 <input
                                     type="email"
                                     name="email"
-                                    placeholder="e.g., sarah@example.com"
+                                    placeholder="e.g., sarah@franciscogardeners.com"
                                     value={formData.email}
                                     onChange={handleChange}
                                     required
@@ -216,18 +216,19 @@ export default function Contact() {
                                         name="phone"
                                         value={formData.phone}
                                         onChange={handleChange}
-                                        placeholder="+977 98XXXXXXXX"
+                                        placeholder="240 345 XXXX"
                                         pattern="[0-9+().\s-]+"
                                         title="Enter a phone number containing 7–15 digits."
                                         required
+                                        className="w-full px-4 py-2.5 border border-gray-300 rounded text-sm focus:ring-2 focus:ring-emerald-600 focus:border-transparent focus:bg-white focus:outline-none"
                                     />
                                 </div>
                                 <div>
-                                    <label className="block text-sm font-semibold mb-2">Zip / Neighborhood</label>
+                                    <label className="block text-sm font-semibold mb-2">Extension</label>
                                     <input
                                         type="text"
                                         name="extension"
-                                        placeholder="e.g., 94110 / Mission"
+                                        placeholder="e.g., 1234"
                                         value={formData.extension}
                                         onChange={handleChange}
                                         className="w-full px-4 py-2.5 border border-gray-300 rounded text-sm focus:ring-2 focus:ring-emerald-600 focus:border-transparent focus:bg-white focus:outline-none"

@@ -164,20 +164,20 @@ const MobileDrawer:React.FC<MobileDrawerProps> = ({isOpen,setIsOpen}) => {
             ))}
 
             <div className="pt-4 space-y-2">
-              <Link href="/career" onClick={closeDrawer} className="block">
+              <Link href="/partner" onClick={closeDrawer} className="block">
                 <button
                   className="w-full border rounded-lg px-6 py-2.5 hover:bg-opacity-10 hover:bg-gray-300 transition-colors duration-200"
                   style={{ borderColor: 'var(--text)', color: 'var(--text)' }}
                 >
-                  Career
+                  Partnership
                 </button>
               </Link>
 
-              <Link href="/notice" onClick={closeDrawer} className="block">
+              <Link href="/services" onClick={closeDrawer} className="block">
                 <button 
                   className="w-full bg-teal-900 text-white px-6 py-2.5 rounded-lg hover:bg-teal-800 transition-colors duration-200"
                 >
-                  Notice
+                  Book a service
                 </button>
               </Link>
             </div>

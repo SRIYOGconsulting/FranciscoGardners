@@ -11,9 +11,6 @@ export default function MessagePage() {
 
         {/* HERO HEADER */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-bold text-emerald-600 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100">
-            Leadership Insights
-          </span>
           <h1 className="text-3xl md:text-5xl font-extrabold text-[#0D402B] tracking-tight mt-4">
             A Message From Our Founder
           </h1>
@@ -77,7 +74,7 @@ export default function MessagePage() {
 
                 <div className="flex gap-3 text-sm text-gray-500">
                   <span className="bg-white px-3 py-1 rounded-full border border-emerald-100 text-xs font-medium text-[#0D402B]">
-                    Est. 2018 • San Francisco, CA
+                    Est. 2007 • San Francisco, CA
                   </span>
                 </div>
               </div>
