@@ -1,8 +1,26 @@
 "use client";
 
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 const Floating = () => {
+  const [showBackToTop, setShowBackToTop] = useState(false);
+
+  useEffect(() => {
+    const updateBackToTopVisibility = () => {
+      setShowBackToTop(window.scrollY >= window.innerHeight * 3);
+    };
+
+    updateBackToTopVisibility();
+    window.addEventListener("scroll", updateBackToTopVisibility);
+    window.addEventListener("resize", updateBackToTopVisibility);
+
+    return () => {
+      window.removeEventListener("scroll", updateBackToTopVisibility);
+      window.removeEventListener("resize", updateBackToTopVisibility);
+    };
+  }, []);
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -46,21 +64,23 @@ const Floating = () => {
       >
         <Image src="/icons/messenger.svg" alt="" width={24} height={24} />
       </a>
-      <button
-        type="button"
-        onClick={scrollToTop}
-        aria-label="Back to top"
-        title="Back to top"
-        className={iconClassName}
-      >
-        <Image
-          src="/icons/prev-arrow.svg"
-          alt=""
-          width={24}
-          height={24}
-          className="rotate-90"
-        />
-      </button>
+      {showBackToTop && (
+        <button
+          type="button"
+          onClick={scrollToTop}
+          aria-label="Back to top"
+          title="Back to top"
+          className={iconClassName}
+        >
+          <Image
+            src="/icons/prev-arrow.svg"
+            alt=""
+            width={24}
+            height={24}
+            className="rotate-90"
+          />
+        </button>
+      )}
     </div>
   );
 };
