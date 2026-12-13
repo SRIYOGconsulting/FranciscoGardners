@@ -90,9 +90,6 @@ const Footer = () => {
               <h3 className="font-semibold mb-3 text-[16px]">Links</h3>
               <ul className="space-y-2 text-[15px] leading-[1.6] pl-0">
                 <li className={`py-1 cursor-pointer `}>
-                  <Link href="/calendar" className="hover:text-green-700">Calendar</Link>
-                </li>
-                <li className={`py-1 cursor-pointer `}>
                   <Link href="/faq" className="hover:text-green-700">FAQ</Link>
                 </li>
                 <li className={`py-1 cursor-pointer `}>

@@ -341,9 +341,7 @@ export default function VideoSection() {
 
         {/* HERO HEADER */}
         <div className="text-center max-w-3xl mx-auto mb-10">
-          <span className="text-xs font-bold text-emerald-600 uppercase tracking-widest bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-100">
-            Francisco Gardeners
-          </span>
+        
           <h1 className="text-3xl md:text-5xl font-extrabold text-[#0D402B] tracking-tight mt-4">
             Professional Gardening Services in San Francisco
           </h1>
