@@ -1,4 +1,5 @@
 'use client'
+import Link from 'next/link'
 import React, { useState } from 'react'
 
 const Navbar = () => {
@@ -14,7 +15,7 @@ const Navbar = () => {
              </div>
              <div className='flex gap-3 items-center'> 
     
-             <button className='text-sm whitespace-nowrap flex-shrink-0 italic hover:bg-[#ebebeb] hover:text-[#074842] hover:border-none bg-transparent border border-[#ebebeb] px-3 py-1 rounded-md cursor-pointer'>Book Now</button>
+             <Link href="/services" className='text-sm whitespace-nowrap flex-shrink-0 italic hover:bg-[#ebebeb] hover:text-[#074842] hover:border-none bg-transparent border border-[#ebebeb] px-3 py-1 rounded-md cursor-pointer'>Book Now</Link>
              <button className='text-sm sm:text-sm hover:bg-[#ebebeb] hover:text-[#074842] hover:border-none bg-transparent border border-[#ebebeb] px-2 py-1 rounded-md cursor-pointer' onClick={()=>setVisible(false)}>
               X
             </button>
