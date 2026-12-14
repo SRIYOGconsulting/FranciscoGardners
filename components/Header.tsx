@@ -405,6 +405,25 @@ const Header = () => {
               {darkIcon ? "☽" : "☀︎"}
             </button>
 
+            {/* Mobile/Tablet Actions */}
+            <div className="flex lg:hidden items-center gap-1.5">
+              <Link
+                href="/partner"
+                onClick={() => setShowMenuPopup(false)}
+                className="text-center border border-teal-900 dark:border-emerald-400 text-teal-900 dark:text-emerald-300 hover:bg-teal-900 dark:hover:bg-emerald-600 hover:text-white text-[10px] sm:text-xs font-medium px-1.5 sm:px-2.5 py-1 rounded-md transition-colors whitespace-nowrap"
+              >
+                Partnership
+              </Link>
+
+              <Link
+                href="/services"
+                onClick={() => setShowMenuPopup(false)}
+                className="text-center bg-teal-900 dark:bg-emerald-700 text-white hover:bg-teal-800 dark:hover:bg-emerald-600 text-[10px] sm:text-xs font-medium px-1.5 sm:px-2.5 py-1 rounded-md transition-colors whitespace-nowrap"
+              >
+                Book a service
+              </Link>
+            </div>
+
             {/* Mobile Menu */}
             <div className="relative lg:hidden shrink-0" ref={popupRef}>
               <button
@@ -413,10 +432,32 @@ const Header = () => {
                   setShowMenuPopup((prev) => !prev);
                 }}
                 aria-expanded={showMenuPopup}
-                aria-label="Toggle navigation popup"
-                className="flex items-center gap-1.5 bg-teal-900 dark:bg-emerald-700 text-white text-xs sm:text-sm font-medium px-3 sm:px-3.5 py-2 rounded-md shadow-sm hover:bg-teal-800 dark:hover:bg-emerald-600 transition-all cursor-pointer whitespace-nowrap"
+                aria-label={
+                  showMenuPopup ? "Close navigation" : "Open navigation"
+                }
+                className="flex h-7 w-7 items-center justify-center bg-teal-900 dark:bg-emerald-700 text-white rounded-md shadow-sm hover:bg-teal-800 dark:hover:bg-emerald-600 transition-all cursor-pointer"
               >
-                <span>{showMenuPopup ? "Close ✕" : "Menu ☰"}</span>
+                {showMenuPopup ? (
+                  <svg aria-hidden="true" viewBox="0 0 24 24" className="w-5 h-5">
+                    <path
+                      d="m6 6 12 12M18 6 6 18"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeLinecap="round"
+                      strokeWidth="2"
+                    />
+                  </svg>
+                ) : (
+                  <svg aria-hidden="true" viewBox="0 0 24 24" className="w-5 h-5">
+                    <path
+                      d="M4 6h16M4 12h16M4 18h16"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeLinecap="round"
+                      strokeWidth="2"
+                    />
+                  </svg>
+                )}
               </button>
 
               {/* Floating Popup */}
@@ -441,24 +482,6 @@ const Header = () => {
                         </Link>
                       );
                     })}
-                  </div>
-
-                  <div className="border-t border-gray-200 dark:border-neutral-700 my-2.5 pt-2.5 grid grid-cols-2 gap-2">
-                    <Link
-                      href="/partner"
-                      onClick={() => setShowMenuPopup(false)}
-                      className="text-center border border-teal-900 dark:border-emerald-400 text-teal-900 dark:text-emerald-300 hover:bg-teal-900 dark:hover:bg-emerald-600 hover:text-white text-xs font-medium py-1.5 rounded-md transition-colors"
-                    >
-                      Partnership
-                    </Link>
-
-                    <Link
-                      href="/services"
-                      onClick={() => setShowMenuPopup(false)}
-                      className="text-center bg-teal-900 dark:bg-emerald-700 text-white hover:bg-teal-800 dark:hover:bg-emerald-600 text-xs font-medium py-1.5 rounded-md transition-colors"
-                    >
-                      Book a service
-                    </Link>
                   </div>
                 </div>
               )}
